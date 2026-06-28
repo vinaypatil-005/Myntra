@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="automation suite">
+	<test name="Myntra tests">
+		<classes>
+
+
+		</classes>
+	</test>
+</suite>
